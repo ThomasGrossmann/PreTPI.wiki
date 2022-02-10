@@ -3,7 +3,9 @@
 >Cette partie va contenir quelques détails sur les outils installés.
 
 #### GIT
->Dernière version de GIT installée avec Chocolatey (choco install git).
+>Dernière version de GIT installée avec Chocolatey
+
+```choco install git```
 
 - Version : 2.35.1.windows.2
 

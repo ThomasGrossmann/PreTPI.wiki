@@ -1,20 +1,20 @@
 
-### *Partie 2 - Installation des outils*
+### Partie 2 - Installation des outils
 >Cette partie va contenir quelques détails sur les outils installés.
 
-#### *GIT*
+#### GIT
 >Dernière version de GIT installée avec Chocolatey (choco install git).
 
 - Version : 2.35.1.windows.2
 
-#### *Flutter*
+#### Flutter
 >Flutter est un SDK à télécharger depuis le site des développeurs.<br>
 https://docs.flutter.dev/get-started/install/windows
 
 - Télécharger le SDK
 - Extraire le contenu du .zip (idéalement ailleurs que dans C:\Program Files\)
 
-#### *Android Studio*
+#### Android Studio
 >https://developer.android.com/studio
 
 Ce qui est installé de base avec Android Studio :
